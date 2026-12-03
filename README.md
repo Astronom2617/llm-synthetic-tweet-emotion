@@ -1,4 +1,4 @@
-# <Project title>
+# LLM-Generated Synthetic Data for Low-Resource Tweet Emotion Classification
 
 ## Research question
 <!-- One or two sentences, written BEFORE running any experiment. -->
