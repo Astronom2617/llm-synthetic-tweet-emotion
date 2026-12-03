@@ -1,0 +1,16 @@
+# Step 1: data and EDA
+datasets
+pandas
+numpy
+matplotlib
+jupyter
+
+# Step 2: baselines (uncomment when you get there)
+# scikit-learn
+# lightgbm
+# mlflow
+
+# Step 3: fine-tuning (installed in Colab/Kaggle, not locally)
+# torch
+# transformers
+# accelerate
